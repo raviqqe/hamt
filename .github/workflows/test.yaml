@@ -17,5 +17,5 @@ jobs:
       - run: go build
       - uses: golangci/golangci-lint-action@v10.0.0
       - run: go test -covermode atomic -coverprofile coverage.txt
-      - uses: codecov/codecov-action@v7.1.1
+      - uses: codecov/codecov-action@v7.2.0
       - run: go test -bench .
